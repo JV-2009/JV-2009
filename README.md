@@ -1,48 +1,43 @@
-# Hey, I'm Jai 👋
+# Hi, I'm Jai
 
-### Building ideas at the intersection of business, technology, and AI.
+I'm a student interested in the intersection of business, technology, and artificial intelligence. I enjoy exploring ideas, experimenting with AI tools, and building practical solutions to real-world problems.
 
-I'm a student interested in how technology can solve real-world problems. I enjoy exploring ideas, experimenting with AI tools, and turning concepts into products that people can actually use.
+I'm currently learning how software works under the hood while using AI-assisted development to turn ideas into working applications.
 
-I'm still learning, but I believe the best way to understand technology is to build with it.
+## Projects
 
-## 🚀 What I'm Working On
+### StudyFlow
 
-### 📚 StudyFlow
-An adaptive study planner designed to make studying less overwhelming.
+An adaptive study planner designed to help students manage their syllabus, exam deadlines, and revision schedules.
 
-- Building a study-planning experience around syllabuses, exam dates, and revision schedules.
+- Building a structured study-planning experience around individual syllabuses and exam dates.
 - Exploring how AI can make planning more intuitive and personalized.
-- Focused on making something genuinely useful, not just another demo.
+- Focused on creating a practical product that solves a real problem for students.
 
-## 🧠 What Interests Me
+## Interests
 
-- **AI & Product Development** — using AI to build useful, practical applications.
-- **Business & Technology** — understanding how technology can improve the way people work and make decisions.
-- **Creative Technology** — combining software, visuals, and storytelling.
-- **Problem-Solving** — identifying everyday frustrations and exploring better solutions.
+- Artificial intelligence and AI-powered applications
+- Business, technology, and product development
+- Software development and automation
+- Problem-solving and rapid prototyping
 
-## 🛠️ Tools & Technologies
+## Tools and Technologies
 
-- **Languages:** Java (learning)
-- **AI & Development:** Google AI Studio, AI-assisted coding, and rapid prototyping
-- **Interests:** Web applications, AI-powered tools, product design, and automation
+- Java (learning)
+- Google AI Studio
+- AI-assisted development
+- Web application development
 
-I'm continuously expanding my toolkit as I build and experiment with new ideas.
+## Currently Learning
 
-## 🌱 Currently Learning
+- Understanding the code and architecture behind the applications I build.
+- Working with APIs and AI integrations.
+- Improving my programming and software development fundamentals.
+- Turning ideas into reliable, usable products.
 
-- Becoming more confident with the code behind the applications I build.
-- Understanding how AI integrations, APIs, and application architecture work.
-- Turning early-stage ideas into reliable, usable products.
+## Approach
 
-## 💡 My Approach
+I believe building is one of the best ways to learn. I like starting with a problem, exploring possible solutions, experimenting with technology, and improving the result through iteration.
 
-I don't think you need to know everything before you start building. Start with a real problem, make something that helps, learn from what doesn't work, and keep improving it.
-
-That's the approach I'm trying to follow with every project.
-
----
-
-*Curious by default. Building to learn. Always exploring what's possible.*
+I'm interested in creating things that are not only technically interesting but also genuinely useful.
 
